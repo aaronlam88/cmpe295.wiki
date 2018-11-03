@@ -7,5 +7,6 @@ This stock prediction website project is for collecting current stock data and u
 
 Next, there are some topics we can see:
 
-* [Website Introduction]()
+* [Website Introduction](https://github.com/aaronlam88/cmpe295/wiki/%5BWebsite-Introduction%5D-Getting-Start)
+
 * [Algorithms We Used]()
